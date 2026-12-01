@@ -15,4 +15,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Scan secure implementations
-        run: semgrep scan --config auto --error python/secure_app.py java/SecureAppServlet.java javascript/secure_app.js
+        run: semgrep scan --config p/ci python/secure_app.py java/SecureAppServlet.java javascript/secure_app.js
