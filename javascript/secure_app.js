@@ -14,6 +14,7 @@ app.use(
       httpOnly: true,
       sameSite: "lax",
       secure: true,
+      path: "/",
     },
   })
 );
