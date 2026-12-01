@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+*.class
+*.jar
+*.db
+*.sqlite3
+.env
